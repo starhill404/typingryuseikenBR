@@ -9,5 +9,4 @@ Você pode copiar, adaptar e redistribuir, desde que dê crédito, **não use co
 Esta licença **não** se aplica ao jogo original, às suas imagens, personagens, músicas ou textos originais,
 que pertencem aos respectivos detentores de direitos.
 
-> Troque o crédito abaixo pelo seu nome/apelido antes de publicar:
-> Tradução: FF_GRB.
+Tradução: FF_GRB.
