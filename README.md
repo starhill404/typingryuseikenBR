@@ -54,7 +54,6 @@ Os textos estão **sem acentos** de propósito: o jogo usa Shift-JIS e vogais ac
 | `patch/` | O que é distribuído (aplicadores + dados do patch) |
 | `traducao/` | Textos em português para leitura/revisão (sem o original em japonês) |
 | `ferramentas/` | Código usado para decodificar/recompilar os arquivos do jogo (referência) |
-| `docs/` | Como publicar e notas de versão |
 
 ## Contribuir
 
