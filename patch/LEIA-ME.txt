@@ -1,0 +1,50 @@
+==========================================================================
+ SAINT SEIYA TYPING RYUUSEIKEN  -  TRADUCAO PT-BR (sem acentos)   v1.1
+==========================================================================
+
+Este pacote e um PATCH: ele NAO contem o jogo. Voce precisa ter a sua propria
+copia do jogo (a pasta que tem seiya.exe e as pastas data, grap e sound).
+
+COMO APLICAR (Windows 10/11, nao precisa instalar nada)
+  1. Extraia este .zip numa pasta qualquer (nao rode de dentro do .zip).
+  2. ARRASTE a PASTA DO JOGO e solte em cima de  APLICAR.bat
+     (ou de dois cliques em APLICAR.bat e cole o caminho da pasta quando pedir).
+  3. Espere aparecer "Pronto!". Os arquivos originais ficam guardados em
+     <pasta do jogo>\backup_original
+
+COMO DESFAZER
+  Arraste a pasta do jogo para  DESFAZER.bat  (restaura os originais).
+
+OBSERVACOES
+  - O patch confere se a sua copia e a versao original esperada (verificacao
+    SHA-256). Se algum arquivo for diferente, ele avisa e NAO altera nada.
+  - Pode aplicar mais de uma vez sem problema.
+  - Funciona offline. Nao mexe nas musicas (pasta sound) nem nos saves.
+  - Se o Windows mostrar um aviso de seguranca ao abrir o .bat, escolha
+    "Mais informacoes" > "Executar assim mesmo".
+  - Alternativa (se voce tiver Python 3):  python aplicar.py "C:\pasta\do\jogo"
+
+SE O JOGO NAO ABRIR NO WINDOWS 10/11
+  Clique direito em seiya.exe > Propriedades > Compatibilidade: marque
+  "Executar este programa em modo de compatibilidade" (Windows XP SP3) e
+  "Modo de cores reduzido: 16 bits", e "Desabilitar otimizacoes de tela cheia".
+
+O QUE FOI TRADUZIDO
+  - Toda a historia (introducao, Doze Casas, torneio, treinos e tutorial),
+    quiz completo, falas, galeria, nomes de golpes e termos.
+  - Menus, opcoes, selecao de personagens, telas de resultado, modos,
+    placas das casas, titulos do quiz/recordes/score attack e legendas de local.
+  - Mensagens do programa (sair, aviso de 16 bits, erros).
+  - wpchg.exe (utilitario de papel de parede do jogo): menus, dialogos, dicas
+    e mensagens. E opcional: se a sua pasta nao tiver wpchg.exe, o patch pula.
+
+AINDA EM JAPONES (limitacoes conhecidas)
+  - Logo da tela de titulo, tutorial embutido em algumas imagens de fundo e
+    a barra "Atual / de / certas" do quiz.
+  - Textos digitaveis continuam em romaji japones (a leitura em kana original).
+  - Imagens dos papeis de parede (grap\wpchg.bin) nao foram alteradas.
+
+CREDITOS E AVISOS
+  Traducao nao oficial feita por fas, sem fins lucrativos. Saint Seiya
+  (c) Masami Kurumada / Shueisha / Toei Animation / Bandai. Este patch nao
+  inclui o jogo: distribua SOMENTE este pacote, nunca os arquivos do jogo.
